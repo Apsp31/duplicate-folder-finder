@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.spec.bak
+
+# PyInstaller output
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# App runtime data (user-specific, not source)
+.duplicate-finder/
+
+# IDE
+.vscode/
+.idea/
+*.swp
